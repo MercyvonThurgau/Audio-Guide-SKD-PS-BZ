@@ -1,0 +1,6 @@
+# Betriebssystem- und Editor-Dateien
+.DS_Store
+Thumbs.db
+desktop.ini
+*.tmp
+_site/

@@ -1,0 +1,824 @@
+{
+  "meta": {
+    "title": "Antike Frauenbilder zwischen Macht, Opfer und Mythos",
+    "subtitle": "Wissenschaftlicher Audio-Guide · Staatliche Kunstsammlungen Dresden",
+    "institutions": "Skulpturensammlung bis 1800 & Gemäldegalerie Alte Meister",
+    "intro": "Begleiten Sie uns auf einem kuratierten Rundgang durch sechs Schlüsselwerke im Semperbau am Zwinger. Im Mittelpunkt steht das Spannungsfeld weiblicher Darstellung zwischen antiker Mythologie, kaiserlicher Repräsentation und frühneuzeitlicher Blickregie. Jede Station beginnt mit einer 90-sekündigen moderierten Werkbetrachtung mit synchronisierter Blickführung – anschließend können Sie nach Interesse in antike Quellen, Bildvergleiche und kunsthistorische Analysen eintauchen.",
+    "version": "1.0.0",
+    "voices": {
+      "original": {
+        "id": "original",
+        "label": "Original (Paul & Billy)",
+        "shortLabel": "Original (Paul & Billy)"
+      },
+      "ki": {
+        "id": "ki",
+        "label": "KI-Stimme",
+        "shortLabel": "KI-Stimme"
+      }
+    }
+  },
+  "floors": [
+    {
+      "id": "eg",
+      "label": "Erdgeschoss",
+      "shortLabel": "EG · Skulpturen",
+      "subtitle": "Skulpturensammlung bis 1800 · Semperbau (Stationen 1, 2, 3, 5 & 6)",
+      "stationIds": [1, 2, 3, 5, 6]
+    },
+    {
+      "id": "pavillon",
+      "label": "Deutscher Pavillon",
+      "shortLabel": "Deutscher Pavillon",
+      "subtitle": "Mengs’sche Abgusssammlung am Zwinger (Station 4)",
+      "stationIds": [4]
+    },
+    {
+      "id": "og1",
+      "label": "1. Obergeschoss",
+      "shortLabel": "1. OG · Galerie",
+      "subtitle": "Gemäldegalerie Alte Meister · Semperbau (Gemälde zu Station 5)",
+      "stationIds": [5]
+    }
+  ],
+  "transitions": [
+    {
+      "from": 0,
+      "to": 1,
+      "floorId": "eg",
+      "text": "Start im Erdgeschoss des Semperbaus: Folgen Sie dem Hauptgang in die barocke Skulpturensammlung (Ostflügel) zur Marmorstatue der Atalante."
+    },
+    {
+      "from": 1,
+      "to": 2,
+      "floorId": "eg",
+      "text": "Von Station 1 zu 2: Gehen Sie einige Schritte weiter in den angrenzenden Kabinettraum der Bronzen um 1700. In der Vitrine finden Sie die Gruppe „Apollo und Daphne“."
+    },
+    {
+      "from": 2,
+      "to": 3,
+      "floorId": "eg",
+      "text": "Von Station 2 zu 3: Bleiben Sie im Bereich der barocken Klein- und Mittelbronzen und wechseln Sie zur freistehenden Bronzegruppe „Paris und Helena“, die Sie vollständig umschreiten können."
+    },
+    {
+      "from": 3,
+      "to": 4,
+      "floorId": "pavillon",
+      "text": "Von Station 3 zu 4: Verlassen Sie den Semperbau-Flügel über den Übergang bzw. Zwingerhof in Richtung Deutscher Pavillon (Mengs’sche Abgüsse) zur monumentalen Laokoon-Gruppe."
+    },
+    {
+      "from": 4,
+      "to": 5,
+      "floorId": "eg",
+      "text": "Von Station 4 zu 5: Kehren Sie ins Erdgeschoss des Semperbaus (Antikensammlung) zur Porträtstatue der Lucilla zurück. Beachten Sie die Sichtachse durch die Glastür – das zugehörige Gemälde der „Schlummernden Venus“ befindet sich darüber im 1. Obergeschoss (Gemäldegalerie Alte Meister)."
+    },
+    {
+      "from": 5,
+      "to": 6,
+      "floorId": "eg",
+      "text": "Von Station 5 zu 6: Treten Sie abschließend in die repräsentative Antikenhalle des Erdgeschosses vor. Im Zentrum empfangen Sie die Große und die beiden Kleinen Herkulanerinnen."
+    }
+  ],
+  "stations": [
+    {
+      "id": 1,
+      "slug": "atalante",
+      "title": "Atalante",
+      "artist": "Pierre Lepautre",
+      "date": "1704",
+      "medium": "Carrara-Marmor",
+      "location": "Skulpturensammlung bis 1800, Erdgeschoss",
+      "inventoryNumber": "Hm / Barockskulptur (SKD)",
+      "themeTag": "Bewegung, Selbstbestimmung & List",
+      "floorId": "eg",
+      "mapPositions": {
+        "eg": { "x": 86, "y": 148 }
+      },
+      "image": "images/s01_atalante.jpg",
+      "imageCaption": "Pierre Lepautre, Atalante, 1704, Marmor, Skulpturensammlung SKD",
+      "aspectRatio": "3/4",
+      "basisAudio": {
+        "durationSec": 90,
+        "original": "audio/s01_basis_original.mp3",
+        "ki": "audio/s01_basis_ki.mp3",
+        "transcriptSummary": "In dieser 90-sekündigen Einführung betrachten wir Atalantes dynamischen Lauf, die flatternde Gewandführung und die gespannte Handhaltung im Moment der Entscheidung beim Wettlauf gegen Hippomenes."
+      },
+      "pins": [
+        {
+          "number": 1,
+          "label": "Laufhaltung",
+          "shortCaption": "Gestreckter Ausfallschritt: Der Schwerpunkt schnellt nach vorn – höchste Dynamik im schweren Marmor.",
+          "x": 46,
+          "y": 73,
+          "startSec": 12,
+          "endSec": 34
+        },
+        {
+          "number": 2,
+          "label": "Gewandwurf",
+          "shortCaption": "Der Wind drückt die dünne Tunika an den Körper und lässt den Stoff hinter Atalante wie ein Segel aufbauschen.",
+          "x": 63,
+          "y": 48,
+          "startSec": 36,
+          "endSec": 60
+        },
+        {
+          "number": 3,
+          "label": "Handhaltung",
+          "shortCaption": "Die ausgestreckte Hand und der zurückgewandte Blick markieren den Augenblick der Ablenkung durch den goldenen Apfel.",
+          "x": 31,
+          "y": 33,
+          "startSec": 62,
+          "endSec": 86
+        }
+      ],
+      "deepDives": {
+        "reference": {
+          "title": "Antikes Referenzwerk",
+          "sourceTitle": "Ovid, Metamorphosen 10, 560–707 (Auszug: V. 652–670)",
+          "earcatcher": "„Sie erstaunte – und begierig nach dem glänzenden Apfel biegt sie aus der Bahn und hebt das rollende Gold auf.“",
+          "passages": [
+            {
+              "latin": "Signa tubae dederant, cum carcere pronus uterque emicat et summam celeri pede libat harenam.",
+              "german": "Die Trompeten hatten das Zeichen gegeben, da schießen beide vorgebeugt aus den Schranken und streifen mit schnellem Fuß kaum die Oberfläche des Sandes."
+            },
+            {
+              "latin": "Nitidaque cupidine pomi declinat cursus aurumque volubile tollit. Praeterit Hippomenes; resonant spectacula plausu.",
+              "german": "Und aus Begierde nach dem glänzenden Apfel biegt sie aus ihrer Laufbahn ab und hebt das rollende Gold auf. Hippomenes zieht vorbei; die Ränge hallen wider vom Beifall."
+            }
+          ],
+          "commentary": "Bei Ovid ist Atalante zunächst die unbezwingbare Läuferin, die über ihre Freier und damit über ihre eigene Autonomie verfügt. Erst durch das göttliche Eingreifen der Venus – drei goldene Äpfel, die Hippomenes auf die Bahn wirft – wird ihre Schnelligkeit gebrochen.",
+          "audio": {
+            "durationSec": 42,
+            "original": "audio/s01_ref_original.mp3",
+            "ki": "audio/s01_ref_ki.mp3"
+          }
+        },
+        "comparison": {
+          "title": "Vergleich zu ähnlichen Darstellungen",
+          "compareTitle": "Gegenstück: Hippomenes von Guillaume Coustou",
+          "primaryLabel": "Atalante (Lepautre, 1704)",
+          "secondaryLabel": "Hippomenes (Coustou, 1712)",
+          "secondaryImage": "images/s01_vergleich_hippomenes.jpg",
+          "secondaryCaption": "Guillaume Coustou d. Ä., Hippomenes, Marmor, 1712 (Pendant zur Atalante)",
+          "text": "Ursprünglich bildete Lepautres Atalante ein paarweises Ensemble mit dem laufenden Hippomenes von Guillaume Coustou. Erst im räumlichen Gegenüber entfaltet sich die dramatische Choreografie: Während Hippomenes den Blick nach vorn richtet und den nächsten goldenen Apfel wirft, dreht sich Atalante im Lauf zur Seite. Die Skulpturen waren als Blickachsen-Figuren im Park von Marly konzipiert, bei denen der Betrachter selbst zum Zuschauer des antiken Wettlaufs wird.",
+          "audio": {
+            "durationSec": 38,
+            "original": "audio/s01_vergleich_original.mp3",
+            "ki": "audio/s01_vergleich_ki.mp3"
+          }
+        },
+        "artist": {
+          "title": "Künstler und Entstehung",
+          "facts": [
+            { "label": "Künstler", "value": "Pierre Lepautre (1659–1744)" },
+            { "label": "Datierung", "value": "1704" },
+            { "label": "Material", "value": "Marmor" },
+            { "label": "Auftraggeber", "value": "Königlicher Hof Ludwigs XIV. (Marly) / Dresdner Rezeption" },
+            { "label": "Sammlung", "value": "Skulpturensammlung bis 1800, SKD" }
+          ],
+          "text": "Pierre Lepautre schuf die Figur der Atalante im Umfeld der französischen Hofkunst unter Ludwig XIV., ausgehend von einer berühmten antiken Marmorstatue im Besitz der Familie Barberini bzw. Borghese. Durch den augusteischen Kunsttransfer gelangten französische Spitzenwerke und Repliken nach Dresden, wo sie das höfische Ideal von Eleganz, Bewegung und antiker Bildung verkörperten.",
+          "audio": {
+            "durationSec": 36,
+            "original": "audio/s01_kuenstler_original.mp3",
+            "ki": "audio/s01_kuenstler_ki.mp3"
+          }
+        },
+        "arthistory": {
+          "title": "Kunstgeschichtliche Infos",
+          "text": "Die Figur der Atalante steht kunsthistorisch an der Schnittstelle zwischen weiblicher Handlungsfähigkeit und barocker Ästhetisierung. Anders als passive Opferfiguren wird ihr Körper athletisch, gespannt und zielgerichtet inszeniert. Zugleich nutzt Lepautre das durchscheinende, eng anliegende Gewand (nasser Stil), um anatomische Reize und höfische Grazie miteinander zu verbinden. Der Moment kurz vor der Niederlage wird nicht als Tragödie, sondern als elegantes Spiel zwischen Geschwindigkeit, Neugier und Schicksal gelesen.",
+          "highlights": [
+            "Diagonale Kompositionsachse erzeugt maximale Bewegungsillusion im Stein.",
+            "Spannung zwischen kraftvoller Athletik und höfisch-eleganter Körpersprache.",
+            "Vom antiken Mythos über die barocke Gartenplastik in die museale Einzelaufstellung."
+          ],
+          "audio": {
+            "durationSec": 44,
+            "original": "audio/s01_kunstgeschichte_original.mp3",
+            "ki": "audio/s01_kunstgeschichte_ki.mp3"
+          }
+        }
+      }
+    },
+    {
+      "id": 2,
+      "slug": "apollo-und-daphne",
+      "title": "Apollo und Daphne",
+      "artist": "Französischer Künstler nach Gian Lorenzo Bernini",
+      "date": "um 1700",
+      "medium": "Bronze",
+      "location": "Skulpturensammlung bis 1800, Erdgeschoss",
+      "inventoryNumber": "Inv.-Nr. H4 153/6",
+      "themeTag": "Flucht, Gewalt & Metamorphose",
+      "floorId": "eg",
+      "mapPositions": {
+        "eg": { "x": 168, "y": 148 }
+      },
+      "image": "images/s02_apollo_daphne.jpg",
+      "imageCaption": "Französischer Künstler nach Bernini, Apollo und Daphne, Bronze, um 1700, Inv.-Nr. H4 153/6",
+      "aspectRatio": "3/4",
+      "basisAudio": {
+        "durationSec": 90,
+        "original": "audio/s02_basis_original.mp3",
+        "ki": "audio/s02_basis_ki.mp3",
+        "transcriptSummary": "Im Fokus der ersten 90 Sekunden steht der dramatische Umschlag von Verfolgung in Verwandlung: von Daphnes verwurzelnden Füßen über die sprießenden Lorbeerzweige bis zu Apollos vergeblichem Griff."
+      },
+      "pins": [
+        {
+          "number": 1,
+          "label": "Verwurzelnde Füße",
+          "shortCaption": "Daphnes Zehen graben sich als Wurzeln in den Boden – die rasende Flucht erstarrt augenblicklich.",
+          "x": 54,
+          "y": 73,
+          "startSec": 14,
+          "endSec": 36
+        },
+        {
+          "number": 2,
+          "label": "Rinde und Lorbeerblätter an den Fingern",
+          "shortCaption": "Aus den nach oben gereckten Händen sprießen feine Lorbeerzweige; Rinde umschließt bereits die Hüfte.",
+          "x": 68,
+          "y": 24,
+          "startSec": 39,
+          "endSec": 63
+        },
+        {
+          "number": 3,
+          "label": "Apollos Griff",
+          "shortCaption": "Apollos Hand greift nach Daphnes Körper – doch unter seinen Fingern fühlt er bereits harte Baumrinde.",
+          "x": 39,
+          "y": 51,
+          "startSec": 66,
+          "endSec": 87
+        }
+      ],
+      "deepDives": {
+        "reference": {
+          "title": "Antikes Referenzwerk",
+          "sourceTitle": "Ovid, Metamorphosen 1, 452–567 (Auszug: V. 548–556)",
+          "earcatcher": "„Noch spürt Phoebus das Herz unter der neuen Rinde schlagen – doch der Baum entzieht sich seinen Küssen.“",
+          "passages": [
+            {
+              "latin": "Vix prece finita torpor gravis occupat artus, mollia cinguntur tenui praecordia libro, in frondem crines, in ramos bracchia crescunt.",
+              "german": "Kaum hat sie ihr Gebet beendet, ergreift schwere Starre die Glieder, die weiche Brust wird von dünner Rinde umschlossen, das Haar wächst zu Laub, die Arme wachsen zu Zweigen."
+            },
+            {
+              "latin": "Pes modo tam velox pigris radicibus haeret, ora cacumen habet: remanet nitor unus in illa. Hanc quoque Phoebus amat positaque in stipite dextra sentit adhuc trepidare novo sub cortice pectus.",
+              "german": "Der eben noch so schnelle Fuß haftet mit trägen Wurzeln am Grund, das Gesicht umgibt der Wipfel: allein ihr Glanz bleibt zurück. Auch so liebt Phoebus sie noch und spürt, die Rechte an den Stamm gelegt, noch immer das Herz unter der neuen Rinde beben."
+            }
+          ],
+          "commentary": "Ovid schildert Daphnes Verwandlung als letzten Ausweg aus einer drohenden Vergewaltigung: Um ihre körperliche Selbstbestimmung zu bewahren, bittet sie ihren Vater Peneios um die Zerstörung ihrer menschlichen Gestalt.",
+          "audio": {
+            "durationSec": 45,
+            "original": "audio/s02_ref_original.mp3",
+            "ki": "audio/s02_ref_ki.mp3"
+          }
+        },
+        "comparison": {
+          "title": "Vergleich zu ähnlichen Darstellungen",
+          "compareTitle": "Gian Lorenzo Berninis Marmorgruppe in Rom (1622–1625)",
+          "primaryLabel": "Dresdner Bronze (um 1700)",
+          "secondaryLabel": "Bernini, Rom (Marmor, 1622–25)",
+          "secondaryImage": "images/s02_vergleich_bernini_rom.jpg",
+          "secondaryCaption": "Gian Lorenzo Bernini, Apollo und Daphne, Marmor, 1622–1625, Galleria Borghese, Rom",
+          "text": "Die Dresdner Bronze übersetzt Berninis weltberühmtes, lebensgroßes Marmorwerk aus der römischen Galleria Borghese in das kompakte Format barocker Kabinettbronze. Während Bernini im kühlen weißen Marmor das Wunder der stofflichen Illusion auf die Spitze treibt, betont die dunkle, lichtreflektierende Bronze die Konturen und den dramatischen Schwung der diagonalen Silhouetten. Zudem erlaubte die Kleinbronze das private Studieren und Umschreiten in fürstlichen Kunstkammern.",
+          "audio": {
+            "durationSec": 40,
+            "original": "audio/s02_vergleich_original.mp3",
+            "ki": "audio/s02_vergleich_ki.mp3"
+          }
+        },
+        "artist": {
+          "title": "Künstler und Entstehung",
+          "facts": [
+            { "label": "Künstler", "value": "Französischer Bildhauer/Gießer nach Gian Lorenzo Bernini" },
+            { "label": "Datierung", "value": "um 1700" },
+            { "label": "Material", "value": "Bronze, patiniert" },
+            { "label": "Inventarnummer", "value": "H4 153/6" },
+            { "label": "Sammlung", "value": "Skulpturensammlung bis 1800, SKD" }
+          ],
+          "text": "Um 1700 blühte in Paris die Produktion qualitätvoller Bronzereduktionen nach berühmten antiken und römisch-barocken Vorbildern. August der Starke erwarb gezielt französische Bronzen für das Dresdner Schloss und seine Kunstsammlungen, um den Glanz Roms und Versailles’ an der Elbe zu vereinen.",
+          "audio": {
+            "durationSec": 35,
+            "original": "audio/s02_kuenstler_original.mp3",
+            "ki": "audio/s02_kuenstler_ki.mp3"
+          }
+        },
+        "arthistory": {
+          "title": "Kunstgeschichtliche Infos",
+          "text": "Kunsthistorisch offenbart die Gruppe eine tiefgreifende Ambivalenz: Was in der antiken Quelle als gewaltsame Verfolgung und Verlust der menschlichen Existenz erscheint, wird im Barock zum ästhetischen Triumph über Materialgrenzen stilisiert. Bernini und seine Nachfolger wählen exakt den Sekundenbruchteil der Berührung – eine kühne Dramaturgie, bei der der Betrachter durch das Umschreiten zunächst Apollos Perspektive einnimmt und erst beim Weitergehen Daphnes Entsetzen im Gesicht erblickt.",
+          "highlights": [
+            "Paralleler Schwung beider Körper erzeugt ein offenes, lichtdurchflutetes Bogenmotiv.",
+            "Kontrast zwischen Apollos ungläubigem Staunen und Daphnes panischer Abwehr.",
+            "Spannungsfeld zwischen mythologischer Gewalt und virtuoser barocker Schönheit."
+          ],
+          "audio": {
+            "durationSec": 46,
+            "original": "audio/s02_kunstgeschichte_original.mp3",
+            "ki": "audio/s02_kunstgeschichte_ki.mp3"
+          }
+        }
+      }
+    },
+    {
+      "id": 3,
+      "slug": "paris-und-helena",
+      "title": "Paris und Helena (Raub der Helena)",
+      "artist": "Barocke Bronzegruppe (Umkreis der römisch-französischen Plastik)",
+      "date": "um 1700",
+      "medium": "Bronze",
+      "location": "Skulpturensammlung bis 1800, Erdgeschoss",
+      "inventoryNumber": "Skulpturensammlung SKD",
+      "themeTag": "Entführung, Einwilligung & Blickwechsel",
+      "floorId": "eg",
+      "mapPositions": {
+        "eg": { "x": 252, "y": 148 }
+      },
+      "image": "images/s03_paris_helena.jpg",
+      "imageCaption": "Bronzegruppe Paris und Helena / Raub der Helena, Skulpturensammlung SKD",
+      "aspectRatio": "3/4",
+      "basisAudio": {
+        "durationSec": 90,
+        "original": "audio/s03_basis_original.mp3",
+        "ki": "audio/s03_basis_ki.mp3",
+        "transcriptSummary": "Diese 90-sekündige Betrachtung lädt zum Umschreiten ein: Ist Helena Opfer eines gewaltsamen Raubes oder folgt sie Paris aus eigenem Entschluss? Die Körpersprache bleibt bewusst doppeldeutig."
+      },
+      "pins": [
+        {
+          "number": 1,
+          "label": "Helenas Armhaltung",
+          "shortCaption": "Abwehr oder Hingabe? Helenas erhobene und angewinkelte Arme lassen beide Lesarten offen.",
+          "x": 58,
+          "y": 34,
+          "startSec": 13,
+          "endSec": 36
+        },
+        {
+          "number": 2,
+          "label": "Paris’ Griff",
+          "shortCaption": "Paris hebt Helena kraftvoll empor und sichert sie an Taille und Hüfte – die klassische Raubgruppen-Ikonografie.",
+          "x": 43,
+          "y": 54,
+          "startSec": 39,
+          "endSec": 62
+        },
+        {
+          "number": 3,
+          "label": "Körperachse beim Umschreiten",
+          "shortCaption": "Die verschraubte Figura serpentinata zwingt zur Bewegung um das Werk: Von jeder Seite kippt die Machtbalance neu.",
+          "x": 51,
+          "y": 72,
+          "startSec": 65,
+          "endSec": 87
+        }
+      ],
+      "deepDives": {
+        "reference": {
+          "title": "Antikes Referenzwerk",
+          "sourceTitle": "Ovid, Heroides 16 & 17 sowie Vergil, Aeneis 2",
+          "earcatcher": "„Ich zögere noch – und doch hat mein Herz die Furcht schon gegen das Verlangen eingetauscht.“",
+          "passages": [
+            {
+              "latin": "Ovid, Heroides 17, 185–186: Quod male persuades, utinam bene cogere posses! Vi mea rusticitas excutienda fuit.",
+              "german": "Ovid, Heroides 17: Wozu du mich schlecht überredest, könntest du mich doch klug zwingen! Mit sanfter Gewalt müsste meine Scheu überwunden werden."
+            },
+            {
+              "latin": "Vergil, Aeneis 2, 573–574: Illa sibi infestos eversa ob Pergama Teucros et poenas Danaum ... praemetuens, Troiae et patriae communis Erinys.",
+              "german": "Vergil, Aeneis 2: Sie fürchtet die ihr feindlichen Troer wegen des zerstörten Pergamon und die Strafe der Griechen – Trojas und ihrer Heimat gemeinsamer Rachegeist."
+            }
+          ],
+          "commentary": "Schon die antike Literatur schwankt zwischen zwei extremen Urteilen über Helena: In Ovids fiktiven Liebesbriefen (Heroides 16–17) reflektiert sie selbstbewusst über Begehren, Ruf und Risiko, während Vergil sie im brennenden Troja als unheilbringende Ursache des Krieges dämonisiert.",
+          "audio": {
+            "durationSec": 44,
+            "original": "audio/s03_ref_original.mp3",
+            "ki": "audio/s03_ref_ki.mp3"
+          }
+        },
+        "comparison": {
+          "title": "Vergleich zu ähnlichen Darstellungen",
+          "compareTitle": "Gemälde zum Raub der Helena (Guido Reni & Angelika Kauffmann)",
+          "primaryLabel": "Dresdner Bronzegruppe",
+          "secondaryLabel": "Guido Reni / Angelika Kauffmann",
+          "secondaryImage": "images/s03_vergleich_reni_kauffmann.jpg",
+          "secondaryCaption": "Vergleich: Guido Reni (Entführung der Helena, 1626–29) und Angelika Kauffmann (Venus überredet Helena, 1790)",
+          "text": "Im Vergleich zur kraftvoll verschlungenen Dreidimensionalität der Bronzegruppe verlagern Maler wie Guido Reni (1626–29) und später Angelika Kauffmann (1790) das Drama in die psychologische Zwischenebene. Bei Reni schreitet Helena fast gelassen im festlichen Gefolge an der Hand des Paris davon; bei Kauffmann rückt Venus als vermittelnde Kraft in den Mittelpunkt und entlastet Helena moralisch. Die Skulptur dagegen verdichtet das ganze Motiv auf die physische Spannung zweier Körper.",
+          "audio": {
+            "durationSec": 42,
+            "original": "audio/s03_vergleich_original.mp3",
+            "ki": "audio/s03_vergleich_ki.mp3"
+          }
+        },
+        "artist": {
+          "title": "Künstler und Entstehung",
+          "facts": [
+            { "label": "Gattung", "value": "Freiplastische Raubgruppe in Bronze" },
+            { "label": "Tradition", "value": "In Nachfolge Giambolognas & barocker Hofkunst" },
+            { "label": "Entstehungszeit", "value": "um 1700" },
+            { "label": "Sammlung", "value": "Skulpturensammlung bis 1800, SKD" }
+          ],
+          "text": "Die Darstellung von Paris und Helena gehört zum Kanon der barocken Raubgruppen, die seit Giambolognas „Raub der Sabinerinnen“ (1583) als Prüfstein bildhauerischer Meisterschaft galten. In Dresden bildeten solche Bronzen das gelehrte Gesprächsmaterial der höfischen Gesellschaft.",
+          "audio": {
+            "durationSec": 34,
+            "original": "audio/s03_kuenstler_original.mp3",
+            "ki": "audio/s03_kuenstler_ki.mp3"
+          }
+        },
+        "arthistory": {
+          "title": "Kunstgeschichtliche Infos",
+          "text": "Die mehransichtige Komposition (Figura serpentinata) macht den Betrachter selbst zum Mitspieler der Deutung. Je nach Standpunkt wirkt Helena entweder wie eine überwältigte Gefangene oder wie eine Partnerin, die sich dem Ausbruch aus Sparta anvertraut. Diese bewusste Offenheit spiegelt den jahrhundertealten Diskurs um weibliche Schuldzuweisung im Mythos des Trojanischen Krieges wider.",
+          "highlights": [
+            "Keine privilegierte Hauptansicht: Erst das Umschreiten erschließt den Sinn.",
+            "Typologie der „Raubgruppe“ verschleiert häufig die Grenze zwischen Gewalt und Erotik.",
+            "Helena als Projektionsfläche zwischen verführerischer Macht und Sündenbock."
+          ],
+          "audio": {
+            "durationSec": 43,
+            "original": "audio/s03_kunstgeschichte_original.mp3",
+            "ki": "audio/s03_kunstgeschichte_ki.mp3"
+          }
+        }
+      }
+    },
+    {
+      "id": 4,
+      "slug": "laokoon-gruppe",
+      "title": "Laokoon-Gruppe",
+      "artist": "Mengs’scher Gipsabguss nach Hagesandros, Polydoros & Athanodoros",
+      "date": "Abguss Ende 18. Jh. (Original um 40–20 v. Chr.)",
+      "medium": "Gipsabguss nach vatikanischem Marmororiginal",
+      "location": "Deutscher Pavillon, Mengs’sche Abgusssammlung",
+      "inventoryNumber": "Mengs’sche Sammlung (SKD)",
+      "themeTag": "Pathos, Schmerz & männliches Opferbild",
+      "floorId": "pavillon",
+      "mapPositions": {
+        "pavillon": { "x": 180, "y": 140 }
+      },
+      "image": "images/s04_laokoon.jpg",
+      "imageCaption": "Laokoon-Gruppe, Mengs’scher Gipsabguss nach dem vatikanischen Original, Deutscher Pavillon, SKD",
+      "aspectRatio": "3/4",
+      "basisAudio": {
+        "durationSec": 90,
+        "original": "audio/s04_basis_original.mp3",
+        "ki": "audio/s04_basis_ki.mp3",
+        "transcriptSummary": "Als gezielter Kontrapunkt zu den weiblichen Opfer- und Fluchtdarstellungen analysieren wir in 90 Sekunden das männliche Pathos der Laokoon-Gruppe: Schlangenbiss, schmerzverzerrtes Antlitz und das Schicksal der Söhne."
+      },
+      "pins": [
+        {
+          "number": 1,
+          "label": "Schlangenbiss in der Hüfte",
+          "shortCaption": "Der Biss in die linke Hüfte löst das schlagartige Zurückweichen des muskulösen Oberkörpers aus.",
+          "x": 38,
+          "y": 54,
+          "startSec": 14,
+          "endSec": 36
+        },
+        {
+          "number": 2,
+          "label": "Gesichtsausdruck",
+          "shortCaption": "Tiefliegende Augen, geöffneter Mund, gewölbte Stirn: Winckelmann sah hier „edle Einfalt und stille Größe“ – Lessing den gemilderten Schrei.",
+          "x": 49,
+          "y": 24,
+          "startSec": 39,
+          "endSec": 63
+        },
+        {
+          "number": 3,
+          "label": "Die beiden Söhne",
+          "shortCaption": "Der linke Sohn sinkt bereits entkräftet zusammen, der rechte versucht noch verzweifelt, die Schlinge vom Knöchel zu lösen.",
+          "x": 74,
+          "y": 64,
+          "startSec": 66,
+          "endSec": 87
+        }
+      ],
+      "deepDives": {
+        "reference": {
+          "title": "Antikes Referenzwerk",
+          "sourceTitle": "Vergil, Aeneis 2, 40–56 & 199–233 (Auszug)",
+          "earcatcher": "„Schreckliches Gebrüll erhebt er zu den Sternen – wie der verwundete Stier, der dem Altar entflieht.“",
+          "passages": [
+            {
+              "latin": "Vergil, Aeneis 2, 48–49: Equo ne credite, Teucri. Quidquid id est, timeo Danaos et dona ferentis.",
+              "german": "Traut dem Pferde nicht, Trojaner! Was immer es ist, ich fürchte die Griechen, auch wenn sie Geschenke bringen."
+            },
+            {
+              "latin": "Vergil, Aeneis 2, 222–224: Clamores simul horrendos ad sidera tollit: qualis mugitus, fugit cum saucius aram taurus et incertam excussit cervice securim.",
+              "german": "Zugleich erhebt er schreckliches Geschrei zu den Sternen: wie das Gebrüll, wenn ein verwundeter Stier vom Altar flieht und das unsichere Beil vom Nacken schüttelt."
+            }
+          ],
+          "commentary": "Bei Vergil wird der trojanische Priester Laokoon bestraft, weil er vor dem hölzernen Pferd warnt. Sein Tod besiegelt das Schicksal Trojas – ein unmittelbarer narrativer Anschluss an den Mythos um Paris und Helena aus Station 3.",
+          "audio": {
+            "durationSec": 45,
+            "original": "audio/s04_ref_original.mp3",
+            "ki": "audio/s04_ref_ki.mp3"
+          }
+        },
+        "comparison": {
+          "title": "Vergleich zu ähnlichen Darstellungen",
+          "compareTitle": "Vatikanisches Marmororiginal & Trojanisches Pferd",
+          "primaryLabel": "Mengs’scher Gipsabguss (Dresden)",
+          "secondaryLabel": "Vatikanisches Original (Rom)",
+          "secondaryImage": "images/s04_vergleich_vatikan.jpg",
+          "secondaryCaption": "Laokoon-Gruppe, Marmororiginal in den Vatikanischen Museen (mit historischem Originalarm nach 1957)",
+          "text": "Ein spannendes Detail offenbart der Vergleich zwischen dem Dresdner Gipsabguss und dem heutigen Zustand im Vatikan: Der Mengs’sche Abguss bewahrt die barock-renaissancezeitliche Ergänzung mit heroisch emporgestrecktem rechtem Arm (nach Montorsoli), während im 20. Jahrhundert der tatsächlich originale, angewinkelte Arm gefunden und in Rom montiert wurde. Zudem verknüpft der Mythos die Gruppe unmittelbar mit den Darstellungen des Trojanischen Pferdes.",
+          "audio": {
+            "durationSec": 42,
+            "original": "audio/s04_vergleich_original.mp3",
+            "ki": "audio/s04_vergleich_ki.mp3"
+          }
+        },
+        "artist": {
+          "title": "Künstler und Entstehung",
+          "facts": [
+            { "label": "Originalschöpfer", "value": "Hagesandros, Polydoros & Athanodoros von Rhodos (laut Plinius)" },
+            { "label": "Sammler des Abgusses", "value": "Anton Raphael Mengs (1728–1779)" },
+            { "label": "Erwerb für Dresden", "value": "1782 durch Kurfürst Friedrich August III." },
+            { "label": "Standort", "value": "Deutscher Pavillon, Mengs’sche Abgusssammlung" }
+          ],
+          "text": "Der Hofmaler Anton Raphael Mengs ließ in Rom präzise Gipsabgüsse der berühmtesten Antiken anfertigen. Nach seinem Tod gelangte die Sammlung nach Dresden und machte die Stadt zu einem europäischen Zentrum der Klassizismus-Debatte rund um Johann Joachim Winckelmann und Gotthold Ephraim Lessing.",
+          "audio": {
+            "durationSec": 38,
+            "original": "audio/s04_kuenstler_original.mp3",
+            "ki": "audio/s04_kuenstler_ki.mp3"
+          }
+        },
+        "arthistory": {
+          "title": "Kunstgeschichtliche Infos",
+          "text": "Warum steht Laokoon in einem Rundgang zu „Antiken Frauenbildern“? Er dient als entscheidender geschlechtsspezifischer Vergleichsmaßstab: Während weibliche Opfer wie Daphne oder Helena oft zwischen Erotisierung, Flucht und ästhetischer Glätte inszeniert werden, erhält der leidende männliche Körper in der antiken wie neuzeitlichen Kunsttheorie heroische Monumentalität, anatomische Kraft und philosophische Würde (Winckelmanns „Laokoon-Debatte“).",
+          "highlights": [
+            "Gegenprobe zum weiblichen Opferbild: Männliches Leiden wird als heroischer Kampf inszeniert.",
+            "Schlüsselwerk für Winckelmanns (1755) und Lessings (1766) Kunsttheorie in Dresden.",
+            "Der Gipsabguss dokumentiert zugleich die historische Restaurierungsgeschichte der Antike."
+          ],
+          "audio": {
+            "durationSec": 47,
+            "original": "audio/s04_kunstgeschichte_original.mp3",
+            "ki": "audio/s04_kunstgeschichte_ki.mp3"
+          }
+        }
+      }
+    },
+    {
+      "id": 5,
+      "slug": "lucilla-und-venus",
+      "title": "Porträtstatue der Lucilla & Schlummernde Venus",
+      "artist": "Römische Bildhauerei (um 165/75 n. Chr.) im Dialog mit Giorgione / Tizian (um 1508/10)",
+      "date": "um 165/175 n. Chr. & um 1508/1510",
+      "medium": "Marmor (Inv.-Nr. Hm 394) & Öl auf Leinwand (Gal.-Nr. 185)",
+      "location": "Skulpturensammlung (EG) · Sichtachse & Gemäldegalerie (1. OG)",
+      "inventoryNumber": "Hm 394 & Gal.-Nr. 185",
+      "themeTag": "Kaiserliche Macht, Göttinnenkörper & voyeuristischer Blick",
+      "floorId": "eg",
+      "secondaryFloorId": "og1",
+      "mapPositions": {
+        "eg": { "x": 195, "y": 218 },
+        "og1": { "x": 195, "y": 142 }
+      },
+      "image": "images/s05_lucilla_venus.jpg",
+      "imageCaption": "Porträtstatue der Lucilla (Marmor, um 165/75 n. Chr., Hm 394) im Dialog mit Giorgione/Tizian, Schlummernde Venus (Gal.-Nr. 185)",
+      "aspectRatio": "3/4",
+      "basisAudio": {
+        "durationSec": 90,
+        "original": "audio/s05_basis_original.mp3",
+        "ki": "audio/s05_basis_ki.mp3",
+        "transcriptSummary": "In 90 Sekunden schlagen wir die Brücke zwischen Antike und Renaissance: Wie kombiniert die römische Kaiserin Lucilla ihr reales Gesicht mit dem idealen Körper der Venus – und wie verwandelt Giorgione dieses Körperideal in der „Schlummernden Venus“?"
+      },
+      "pins": [
+        {
+          "number": 1,
+          "label": "Individuelles Porträt der Kaiserin auf Venuskörper",
+          "shortCaption": "Der realistische Porträtkopf der Kaiserin Lucilla mit zeitgenössischer Frisur sitzt auf einem idealisierten, nackten Göttinnenkörper.",
+          "x": 38,
+          "y": 22,
+          "startSec": 12,
+          "endSec": 36
+        },
+        {
+          "number": 2,
+          "label": "Delphin und Eros",
+          "shortCaption": "Zu Füßen der Statue stützen Delphin und Eros die Figur – eindeutige Attribute der schaumgeborenen Venus.",
+          "x": 27,
+          "y": 76,
+          "startSec": 39,
+          "endSec": 61
+        },
+        {
+          "number": 3,
+          "label": "Schlafende Haltung im Gemälde",
+          "shortCaption": "In der „Schlummernden Venus“ (1. OG) ist die Göttin mit geschlossenen Augen dem unbemerkten Blick des Betrachters ausgesetzt.",
+          "x": 68,
+          "y": 54,
+          "startSec": 64,
+          "endSec": 87
+        }
+      ],
+      "deepDives": {
+        "reference": {
+          "title": "Antikes Referenzwerk",
+          "sourceTitle": "Lukrez, De rerum natura 1, 1–24 (Venus-Hymnus)",
+          "earcatcher": "„Mutter der Römer, Wonne der Menschen und Götter, nährende Venus – durch dich wird alles Lebende ins Licht geboren.“",
+          "passages": [
+            {
+              "latin": "Aeneadum genetrix, hominum divomque voluptas, alma Venus, caeli subter labentia signa quae mare navigerum, quae terras frugiferentis concelebras.",
+              "german": "Stammmutter der Aeneaden, Wonne der Menschen und Götter, nährende Venus, die du unter den gleitenden Gestirnen des Himmels das schiffetragende Meer und die fruchtbringenden Länder belebst."
+            },
+            {
+              "latin": "Te, dea, te fugiunt venti, te nubila caeli adventumque tuum, tibi suavis daedala tellus summittit flores.",
+              "german": "Vor dir, Göttin, vor dir fliehen die Winde, vor dir und deinem Nahen die Wolken des Himmels; dir lässt die kunstvolle Erde liebliche Blumen sprießen."
+            }
+          ],
+          "commentary": "Im kaiserzeitlichen Rom war Venus nicht nur Liebesgöttin, sondern als „Venus Genetrix“ die Ahnherrin des römischen Volkes und Symbol dynastischer Fruchtbarkeit. Sich als Kaiserin „in formam deorum“ (in Göttergestalt) darstellen zu lassen, war daher kein Akt privater Eitelkeit, sondern ein politisches Programm.",
+          "audio": {
+            "durationSec": 43,
+            "original": "audio/s05_ref_original.mp3",
+            "ki": "audio/s05_ref_ki.mp3"
+          }
+        },
+        "comparison": {
+          "title": "Vergleich zu ähnlichen Darstellungen",
+          "compareTitle": "Direkte Gegenüberstellung: Statue (Lucilla) & Gemälde (Schlummernde Venus)",
+          "primaryLabel": "Lucilla als Venus (EG, Hm 394)",
+          "secondaryLabel": "Schlummernde Venus (1. OG, Gal.-Nr. 185)",
+          "secondaryImage": "images/s05_vergleich_schlummernde_venus.jpg",
+          "secondaryCaption": "Giorgione / Tizian, Schlummernde Venus, um 1508/10, Öl auf Leinwand, Gemäldegalerie Alte Meister (1. OG)",
+          "text": "Die Dresdner Neupräsentation im Semperbau inszeniert diesen Dialog sogar architektonisch: Achten Sie auf die Sichtachse durch die Glastür und den Übergang zwischen Antiken- und Gemäldesammlung! Während Lucilla als aufrechte, präsente Kaiserin den Venuskörper als Herrschaftszeichen nutzt, erfindet Giorgione (vollendet von Tizian) im 1. Obergeschoss den modernen liegenden Akt: Die schlafende Venus verschmilzt mit den sanften Hügeln der Landschaft und entzieht sich durch den Schlaf jedem eigenen Blickkontakt.",
+          "audio": {
+            "durationSec": 46,
+            "original": "audio/s05_vergleich_original.mp3",
+            "ki": "audio/s05_vergleich_ki.mp3"
+          }
+        },
+        "artist": {
+          "title": "Künstler und Entstehung",
+          "facts": [
+            { "label": "Statue (EG)", "value": "Porträtstatue der Lucilla (Tochter Mark Aurels), um 165/175 n. Chr., Marmor, Inv.-Nr. Hm 394" },
+            { "label": "Gemälde (1. OG)", "value": "Giorgione (um 1477–1510) & Tizian, um 1508/1510, Öl auf Leinwand, Gal.-Nr. 185" },
+            { "label": "Besonderheit", "value": "Kuratierter Sammlungsdialog zwischen Antike und Renaissance im Semperbau" },
+            { "label": "Orientierung", "value": "Sichtachse durch die Glastür; Gemälde im 1. OG (Venezianische Malerei)" }
+          ],
+          "text": "Annia Aurelia Galeria Lucilla war die Tochter Kaiser Mark Aurels und Ehefrau des Mitkaisers Lucius Verus. Ihre Marmorstatue greift den berühmten Typus der Kapitolinischen Venus auf. Rund 1340 Jahre später schuf Giorgione in Venedig – wohl als Hochzeitsbild für Girolamo Marcello – die „Schlummernde Venus“, die 1699 für die Dresdner Kunstsammlungen erworben wurde.",
+          "audio": {
+            "durationSec": 40,
+            "original": "audio/s05_kuenstler_original.mp3",
+            "ki": "audio/s05_kuenstler_ki.mp3"
+          }
+        },
+        "arthistory": {
+          "title": "Kunstgeschichtliche Infos",
+          "text": "Der Kontrast beider Werke schärft den Blick für die Geschichte weiblicher Nacktheit: In der römischen Kaiserzeit konnte der nackte Göttinnenkörper mit einem individuellen Alters- oder Herrscherinnenporträt kombiniert werden – Nacktheit fungierte hier als abstraktes „Kostüm“ göttlicher Tugend und Fruchtbarkeit. In der venezianischen Renaissance hingegen wird der nackte weibliche Körper privatisiert, erotisiert und durch das Motiv des Schlafes einem ungehinderten, einseitigen Betrachterblick geöffnet.",
+          "highlights": [
+            "Römisches „Theomorphes Porträt“: Realistischer Kopf + idealer Venuskörper = politische Legitimation.",
+            "Sichtachse im Semperbau verbindet zwei Epochen der Aktdarstellung räumlich.",
+            "Blickregie: Aufrechte Präsenz (Lucilla) versus wehrlose Versunkenheit im Schlaf (Venus)."
+          ],
+          "audio": {
+            "durationSec": 48,
+            "original": "audio/s05_kunstgeschichte_original.mp3",
+            "ki": "audio/s05_kunstgeschichte_ki.mp3"
+          }
+        }
+      }
+    },
+    {
+      "id": 6,
+      "slug": "herkulanerinnen",
+      "title": "Große und zwei Kleine Herkulanerinnen",
+      "artist": "Römische Bildhauer nach frühhellenistischen Vorbildern",
+      "date": "1. Jahrhundert n. Chr.",
+      "medium": "Marmor (mit Farbresten)",
+      "location": "Antikenhalle, Erdgeschoss, Skulpturensammlung bis 1800",
+      "inventoryNumber": "Inv.-Nr. Hm 326, Hm 327 & Hm 328",
+      "themeTag": "Würde, Verhüllung & öffentliche Präsenz",
+      "floorId": "eg",
+      "mapPositions": {
+        "eg": { "x": 102, "y": 218 }
+      },
+      "image": "images/s06_herkulanerinnen.jpg",
+      "imageCaption": "Große und zwei Kleine Herkulanerinnen, 1. Jh. n. Chr., Marmor, Antikenhalle, SKD",
+      "aspectRatio": "4/3",
+      "basisAudio": {
+        "durationSec": 90,
+        "original": "audio/s06_basis_original.mp3",
+        "ki": "audio/s06_basis_ki.mp3",
+        "transcriptSummary": "Zum Abschluss unseres Rundgangs stehen wir vor dem berühmtesten Ensemble bekleideter Frauenstatuen der Dresdner Antikensammlung: Wie erzeugen Drapierung, aufrechte Haltung und ruhiger Blick weibliche Autorität ohne Nacktheit?"
+      },
+      "pins": [
+        {
+          "number": 1,
+          "label": "Verhüllende Drapierung (Chiton und Himation)",
+          "shortCaption": "Der schwere Mantel (Himation) schlingt sich über das fein gefältelte Untergewand (Chiton) und formt eine ruhige, geschlossene Silhouette.",
+          "x": 47,
+          "y": 57,
+          "startSec": 13,
+          "endSec": 37
+        },
+        {
+          "number": 2,
+          "label": "Aufrechte Standpose",
+          "shortCaption": "Kontrapost mit sicherem Stand: Die Figuren strahlen ruhige Gravitas und öffentliche Repräsentationskraft aus.",
+          "x": 27,
+          "y": 74,
+          "startSec": 40,
+          "endSec": 63
+        },
+        {
+          "number": 3,
+          "label": "Blickrichtung",
+          "shortCaption": "Der leicht gesenkte, gefasste Blick verkörpert das antike Ideal von Besonnenheit (Sophrosyne) und Würde (Pudicitia).",
+          "x": 50,
+          "y": 22,
+          "startSec": 66,
+          "endSec": 87
+        }
+      ],
+      "deepDives": {
+        "reference": {
+          "title": "Antikes Referenzwerk",
+          "sourceTitle": "Römische Ehren- und Grabinschriften (Laudatio Murdiae, CIL VI 10230, 1. Jh. v. Chr.)",
+          "earcatcher": "„Durch Besonnenheit, Würde, Sittsamkeit und Umsicht gewann sie das höchste öffentliche Lob.“",
+          "passages": [
+            {
+              "latin": "Quibus de causis omnium bonarum feminarum simplex similisque esse laudatio solet, quod naturalia bona propria custodia servata varietates verborum non desiderent.",
+              "german": "Aus diesen Gründen pflegt die Lobrede auf alle ehrbaren Frauen schlicht und einander ähnlich zu sein, weil die natürlichen Vorzüge, durch eigene Standhaftigkeit bewahrt, keiner ausschmückenden Worte bedürfen."
+            },
+            {
+              "latin": "Modestia, probitate, pudicitia, obsequio, lanificio, diligentia, fide par similisque cetereis probeis feminis fuit.",
+              "german": "An Bescheidenheit, Rechtschaffenheit, Sittsamkeit, Gewissenhaftigkeit, Fleiß und Treue stand sie keiner der ehrbaren Frauen nach."
+            }
+          ],
+          "commentary": "Anders als bei den dramatischen Mythen Ovids stehen die Herkulanerinnen im Kontext realer öffentlicher Ehrung: Wohlhabende Bürgerinnen, Priesterinnen und Stifterinnen wurden im Theater oder auf dem Forum mit genau solchen seriellen Ehrenstatuen gewürdigt.",
+          "audio": {
+            "durationSec": 42,
+            "original": "audio/s06_ref_original.mp3",
+            "ki": "audio/s06_ref_ki.mp3"
+          }
+        },
+        "comparison": {
+          "title": "Vergleich zu ähnlichen Darstellungen",
+          "compareTitle": "Große vs. Kleine Herkulanerin & das Seriensystem der Ehrenstatuen",
+          "primaryLabel": "Große Herkulanerin (Hm 326)",
+          "secondaryLabel": "Kleine Herkulanerin (Hm 327)",
+          "secondaryImage": "images/s06_vergleich_kleine_herkulanerin.jpg",
+          "secondaryCaption": "Kleine Herkulanerin (Inv.-Nr. Hm 327) im Vergleich zur Großen Herkulanerin – Mutter-Tochter- bzw. Generationen-Typus",
+          "text": "Die Typen der „Großen“ und „Kleinen Herkulanerin“ zählen zu den am häufigsten wiederholten Statuenschemata der gesamten römischen Antike – über 300 Repliken sind bekannt. Während der geschlossene Mantelgestus der Großen Herkulanerin häufig mit reifer Matronenwürde (oder Demeter) verbunden wurde, wirkt die stärker gedrehte Bewegung der Kleinen Herkulanerin jugendlicher (oft mit Kore/Persephone assoziiert).",
+          "audio": {
+            "durationSec": 40,
+            "original": "audio/s06_vergleich_original.mp3",
+            "ki": "audio/s06_vergleich_ki.mp3"
+          }
+        },
+        "artist": {
+          "title": "Künstler und Entstehung",
+          "facts": [
+            { "label": "Fundort", "value": "Theater von Herculaneum (1711 entdeckt)" },
+            { "label": "Datierung", "value": "1. Jahrhundert n. Chr. (nach griechischen Vorbildern um 300 v. Chr.)" },
+            { "label": "Dresdner Geschichte", "value": "1736 von Kurfürst Friedrich August II. aus dem Nachlass Prinz Eugens erworben" },
+            { "label": "Besonderheit", "value": "Bedeutende Spuren antiker Farbfassung (Polychromie) nachgewiesen" }
+          ],
+          "text": "Die drei Statuen waren die allerersten spektakulären Funde aus dem vom Vesuv verschütteten Herculaneum. Über den Prinzen d’Elboeuf und Prinz Eugen von Savoyen gelangten sie 1736 nach Dresden und begründeten den Weltruhm der Dresdner Antikensammlung – selbst Winckelmann schwärmte in seinen frühen Schriften von ihrer Faltenkunst.",
+          "audio": {
+            "durationSec": 39,
+            "original": "audio/s06_kuenstler_original.mp3",
+            "ki": "audio/s06_kuenstler_ki.mp3"
+          }
+        },
+        "arthistory": {
+          "title": "Kunstgeschichtliche Infos",
+          "text": "Die Herkulanerinnen zeigen, dass weibliche Sichtbarkeit in der Antike keineswegs auf Nacktheit oder mythologische Opferrollen reduziert war. Durch den reichen, kunstvoll abgestuften Faltenwurf von Chiton und Himation wird der Körper nicht ausgelöscht, sondern geschützt und in soziale Würde überführt. Die Statuen veranschaulichen den Übergang vom göttlichen Urbild (Demeter/Kore) zur bürgerlichen Ehrenstatue realer Frauen in römischen Städten.",
+          "highlights": [
+            "Polychromie-Forschung zeigt: Ursprünglich leuchteten die Gewänder in kräftigen Farben und Goldsäumen.",
+            "Verhüllung dient als Zeichen von Status, Unantastbarkeit und bürgerlicher Präsenz.",
+            "Schlussakkord des Rundgangs: Vom gejagten und entblößten Körper zur selbstbewussten, verhüllten Würde."
+          ],
+          "audio": {
+            "durationSec": 45,
+            "original": "audio/s06_kunstgeschichte_original.mp3",
+            "ki": "audio/s06_kunstgeschichte_ki.mp3"
+          }
+        }
+      },
+      "exkurs": {
+        "kicker": "Textueller Exkurs · Gegenbeispiele zum weiblichen Akt",
+        "title": "Bekleidete Macht und Souveränität: Diana von Versailles & Demeter",
+        "intro": "Der Rundgang hat gezeigt, wie stark neuzeitliche und kaiserzeitliche Bilder von Frauen zwischen Nacktheit, Flucht und Blickregie schwanken. Ein Blick auf zwei weitere berühmte bekleidete Statuentypen der Antike verdeutlicht, welche alternativen Rollenbilder durch Gewand, Haltung und Aktion vermittelt wurden:",
+        "items": [
+          {
+            "title": "Diana von Versailles (Artemis)",
+            "subtitle": "Aktive, bewegliche Unabhängigkeit im kurzen Chiton",
+            "image": "images/s06_exkurs_diana.jpg",
+            "imageCaption": "Diana von Versailles (Artemis mit Hirschkuh), römische Kopie nach griechischem Original (Leochares zugeschrieben, 4. Jh. v. Chr.)",
+            "text": "Ganz anders als die ruhende Venus oder die verhüllte Matrone tritt die Jagdgöttin Diana/Artemis im hochgegürteten, kniefreien Chiton auf. Ihre Kleidung ist funktional und dynamisch: Sie schützt den Körper, gewährt zugleich volle Bewegungsfreiheit und unterstreicht ihre unantastbare Autonomie jenseits männlicher Verfügung. Der Griff zum Köcher und der resolute Schritt zeigen weibliche Handlungsfähigkeit als göttliche Macht."
+          },
+          {
+            "title": "Demeter (Ceres)",
+            "subtitle": "Erhabene Autorität durch schweres, bodenlanges Gewand",
+            "image": "images/s06_exkurs_demeter.jpg",
+            "imageCaption": "Statue der Demeter (Typus der thronenden bzw. stehenden Fruchtbarkeitsgöttin), klassisch-hellenistische Tradition",
+            "text": "Als Göttin der Fruchtbarkeit, des Ackerbaus und der gesellschaftlichen Ordnung verkörpert Demeter mütterliche wie politische Souveränität. Ihr schweres, weit herabfallendes Gewand verleiht der Figur architektonische Ruhe und Monumentalität – genau jene Formensprache, die später für die Große Herkulanerin übernommen wurde, um sterblichen Frauen im öffentlichen Raum höchste Achtung zu sichern."
+          }
+        ],
+        "conclusion": "Zusammengenommen beweisen die Herkulanerinnen, Diana und Demeter: In der antiken Skulptur war das Gewand kein bloßes Verbergen, sondern ein differenziertes Medium, um Status, Autonomie, Aktivität und gesellschaftliche Macht sichtbar zu machen."
+      }
+    }
+  ]
+}

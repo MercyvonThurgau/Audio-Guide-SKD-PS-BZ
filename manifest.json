@@ -1,0 +1,26 @@
+{
+  "name": "SKD Audio-Guide: Antike Frauenbilder",
+  "short_name": "SKD Guide",
+  "description": "Wissenschaftlicher Offline-Audio-Guide durch die Staatlichen Kunstsammlungen Dresden: Antike Frauenbilder zwischen Macht, Opfer und Mythos.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#F7F4EE",
+  "theme_color": "#F7F4EE",
+  "lang": "de-DE",
+  "icons": [
+    {
+      "src": "./images/icon-192.svg",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./images/icon-512.svg",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

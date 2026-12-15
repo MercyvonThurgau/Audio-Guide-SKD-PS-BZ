@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, viewport-fit=cover">
+  <meta name="theme-color" content="#F7F4EE">
+  <meta name="description" content="Wissenschaftlicher Offline-Audio-Guide der Staatlichen Kunstsammlungen Dresden: Antike Frauenbilder zwischen Macht, Opfer und Mythos.">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="SKD Audio-Guide">
+  <link rel="manifest" href="./manifest.json">
+  <link rel="icon" type="image/svg+xml" href="./images/icon-192.svg">
+  <link rel="apple-touch-icon" href="./images/icon-192.svg">
+  <title>Antike Frauenbilder – Audio-Guide SKD Dresden</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <div class="app-shell" id="app">
+
+    <!-- ==================== START VIEW ==================== -->
+    <main id="view-home" class="view view-home is-active" aria-label="Startseite">
+      <header class="home-hero">
+        <div class="museum-badge">
+          <span class="badge-dot" aria-hidden="true"></span>
+          <span>Staatliche Kunstsammlungen Dresden</span>
+        </div>
+        <h1 class="home-title" id="home-title">Antike Frauenbilder zwischen Macht, Opfer und Mythos</h1>
+        <p class="home-subtitle" id="home-subtitle">Skulpturensammlung bis 1800 &amp; Gemäldegalerie Alte Meister</p>
+        <p class="home-intro" id="home-intro"></p>
+
+        <div class="home-actions">
+          <button type="button" class="btn btn-primary btn-lg" id="btn-start-tour">
+            <span id="btn-start-label">Rundgang starten</span>
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+
+          <button type="button" class="btn btn-secondary" id="btn-offline-cache">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0-4-4m4 4 4-4M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <span id="btn-offline-label">Alle Inhalte für Offline-Nutzung laden</span>
+          </button>
+
+          <div class="offline-status" id="offline-status" role="status" aria-live="polite" hidden>
+            <div class="offline-status-row">
+              <span id="offline-status-text">Offline-Speicher wird geprüft…</span>
+              <span id="offline-status-pct" class="offline-pct"></span>
+            </div>
+            <div class="offline-progress-track">
+              <div class="offline-progress-fill" id="offline-progress-fill"></div>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <!-- Embedded Interactive SVG Floor Plan -->
+      <section class="card map-section" aria-labelledby="home-map-heading">
+        <div class="section-header">
+          <div>
+            <p class="eyebrow">Interaktiver Lageplan</p>
+            <h2 class="section-title" id="home-map-heading">Semperbau am Zwinger</h2>
+          </div>
+          <span class="pill-subtle" id="home-progress-pill">0 / 6 erledigt</span>
+        </div>
+        <div id="home-map-mount"></div>
+      </section>
+
+      <!-- Compact Route Overview -->
+      <section class="card route-overview" aria-labelledby="route-overview-heading">
+        <div class="section-header">
+          <div>
+            <p class="eyebrow">Feste Routenführung</p>
+            <h2 class="section-title" id="route-overview-heading">Die 6 Stationen</h2>
+          </div>
+        </div>
+        <ol class="station-list" id="home-station-list"></ol>
+      </section>
+
+      <footer class="home-footer">
+        <p>Wissenschaftlicher Audio-Guide · Offline-fähige Web-App (PWA)</p>
+        <button type="button" class="btn-link" id="btn-reset-progress">Fortschritt zurücksetzen</button>
+      </footer>
+    </main>
+
+    <!-- ==================== STATION VIEW ==================== -->
+    <main id="view-station" class="view view-station" aria-label="Stationsansicht" hidden>
+      <!-- Compact Sticky Top Bar -->
+      <header class="station-topbar">
+        <button type="button" class="icon-btn" id="btn-back-home" aria-label="Zur Startseite">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 18l-6-6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+
+        <div class="topbar-progress" aria-live="polite">
+          <div class="topbar-progress-label">
+            <span id="station-progress-text">Station 1 von 6</span>
+            <span class="topbar-floor-tag" id="station-floor-tag">Erdgeschoss</span>
+          </div>
+          <div class="progress-segments" id="station-progress-segments" role="progressbar" aria-valuemin="1" aria-valuemax="6" aria-valuenow="1"></div>
+        </div>
+
+        <button type="button" class="btn-map-trigger" id="btn-open-map" aria-label="Lageplan öffnen">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18l-6 3V6l6-3m0 15 6 3m-6-3V3m6 18 6-3V3l-6 3m0 15V6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <span>Plan</span>
+        </button>
+      </header>
+
+      <!-- Upper Moderated Viewing Stage (Artwork + Sticky Player) -->
+      <div class="station-stage">
+        <!-- Station Label -->
+        <section class="station-heading">
+          <p class="station-kicker" id="station-kicker"></p>
+          <h1 class="station-title" id="station-title"></h1>
+          <p class="station-meta" id="station-meta"></p>
+        </section>
+
+        <!-- Artwork Frame with Synchronized Pins & Zoom -->
+        <section class="artwork-card" aria-label="Werkabbildung mit synchronisierten Bildmarkierungen">
+          <div class="artwork-stage" id="artwork-stage">
+            <img id="station-image" class="artwork-img" src="" alt="" decoding="async">
+            <div class="artwork-fallback" id="station-image-fallback" hidden></div>
+
+            <!-- Synchronized Pins Layer -->
+            <div class="pins-layer" id="pins-layer" aria-label="Interaktive Bildmarkierungen"></div>
+
+            <!-- Zoom Button -->
+            <button type="button" class="zoom-fab" id="btn-zoom-main" aria-label="Bild vergrößern">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="1.9"/><path d="M20 20l-3.5-3.5M11 8v6M8 11h6" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/></svg>
+              <span>Zoom</span>
+            </button>
+
+            <!-- Active Pin Synchronized Caption Banner at Bottom Edge -->
+            <div class="pin-caption-bar" id="pin-caption-bar" aria-live="polite" hidden>
+              <span class="pin-caption-badge" id="pin-caption-badge">1</span>
+              <div class="pin-caption-text">
+                <strong id="pin-caption-title"></strong>
+                <span id="pin-caption-desc"></span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Quick Pin Selector Pills -->
+          <div class="pin-pills" id="pin-pills" aria-label="Details ansteuern"></div>
+        </section>
+
+        <!-- Fixed / Sticky Bottom Audio Dock with Voice Switch directly above Player -->
+        <section class="player-dock" id="player-dock" aria-label="Audio-Player und Sprecherauswahl">
+          <!-- Voice Switcher directly above player -->
+          <div class="voice-switch-wrap">
+            <span class="voice-switch-label">Sprecher:</span>
+            <div class="segmented-control" role="radiogroup" aria-label="Sprecher-Variante wählen">
+              <button type="button" class="seg-btn is-active" data-voice="original" role="radio" aria-checked="true">
+                Original (Paul &amp; Billy)
+              </button>
+              <button type="button" class="seg-btn" data-voice="ki" role="radio" aria-checked="false">
+                KI-Stimme
+              </button>
+            </div>
+          </div>
+
+          <!-- Audio Player Card -->
+          <div class="player-card">
+            <div class="player-meta-row">
+              <span class="player-mode-tag">Basis-Betrachtung · 90 Sek.</span>
+              <span class="player-demo-badge" id="main-demo-badge" hidden title="Platzhalter-Simulation aktiv, solange keine MP3-Datei im Ordner /audio liegt">Demo-Takt</span>
+            </div>
+
+            <!-- Interactive Timeline with Pin Markers -->
+            <div class="timeline-wrap">
+              <div class="timeline-track-shell">
+                <div class="timeline-pin-ranges" id="timeline-pin-ranges" aria-hidden="true"></div>
+                <input type="range" id="main-seek" class="timeline-slider" min="0" max="90" step="0.2" value="0" aria-label="Abspielposition">
+              </div>
+              <div class="time-row">
+                <span id="main-time-current">0:00</span>
+                <span id="main-time-duration">1:30</span>
+              </div>
+            </div>
+
+            <!-- One-Handed Controls Row -->
+            <div class="player-controls">
+              <button type="button" class="ctrl-btn" id="btn-rewind" aria-label="10 Sekunden zurück">
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12a9 9 0 1 0 3-6.7L3 8m0-5v5h5" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                <span class="ctrl-sub">-10s</span>
+              </button>
+
+              <button type="button" class="ctrl-play" id="btn-play-pause" aria-label="Abspielen">
+                <svg class="icon icon-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5-11-6.5z" fill="currentColor"/></svg>
+                <svg class="icon icon-pause" viewBox="0 0 24 24" aria-hidden="true" hidden><rect x="6" y="5" width="4" height="14" rx="1" fill="currentColor"/><rect x="14" y="5" width="4" height="14" rx="1" fill="currentColor"/></svg>
+              </button>
+
+              <button type="button" class="ctrl-btn ctrl-speed" id="btn-speed" aria-label="Abspielgeschwindigkeit umschalten">
+                <span id="speed-label">1.0x</span>
+              </button>
+
+              <button type="button" class="btn-next-station" id="btn-next-station">
+                <span id="btn-next-label">Weiter</span>
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </button>
+            </div>
+          </div>
+        </section>
+      </div>
+
+      <!-- 4 Deep-Dive Buttons in 2x2 Grid BELOW the Player -->
+      <section class="deepdive-section" aria-labelledby="deepdive-heading">
+        <div class="section-header compact">
+          <div>
+            <p class="eyebrow">Vertiefung nach Interesse</p>
+            <h2 class="section-title" id="deepdive-heading">Mehr zu diesem Werk</h2>
+          </div>
+        </div>
+
+        <div class="deepdive-grid" role="group" aria-label="Vier Vertiefungsbereiche">
+          <button type="button" class="deepdive-card" data-deepdive="reference">
+            <span class="dd-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v17H6.5A2.5 2.5 0 0 0 4 22V5.5z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M8 7h8M8 11h8M8 15h5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+            </span>
+            <span class="dd-title">Antikes Referenzwerk</span>
+            <span class="dd-sub" id="dd-sub-reference">Latein &amp; Deutsch + Audio</span>
+          </button>
+
+          <button type="button" class="deepdive-card" data-deepdive="comparison">
+            <span class="dd-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M12 4v16M8 12l-2 0M18 12l-2 0" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+            </span>
+            <span class="dd-title">Vergleich zu ähnlichen Darstellungen</span>
+            <span class="dd-sub" id="dd-sub-comparison">Bildvergleich + Audio</span>
+          </button>
+
+          <button type="button" class="deepdive-card" data-deepdive="artist">
+            <span class="dd-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M5 20a7 7 0 0 1 14 0" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+            </span>
+            <span class="dd-title">Künstler und Entstehung</span>
+            <span class="dd-sub" id="dd-sub-artist">Fakten &amp; Sammlung + Audio</span>
+          </button>
+
+          <button type="button" class="deepdive-card" data-deepdive="arthistory">
+            <span class="dd-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M3 12s3.5-6 9-6 9 6 9 6-3.5 6-9 6-9-6-9-6z" fill="none" stroke="currentColor" stroke-width="1.7"/><circle cx="12" cy="12" r="2.5" fill="none" stroke="currentColor" stroke-width="1.7"/></svg>
+            </span>
+            <span class="dd-title">Kunstgeschichtliche Infos</span>
+            <span class="dd-sub" id="dd-sub-arthistory">Blickregie &amp; Deutung + Audio</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- Station 6 Exclusive Exkurs (Diana von Versailles & Demeter) -->
+      <section class="card exkurs-section" id="station-exkurs" hidden aria-labelledby="exkurs-title"></section>
+
+      <!-- Bottom Station Navigation Helper -->
+      <nav class="station-footer-nav" aria-label="Stationswechsel">
+        <button type="button" class="btn btn-ghost" id="btn-prev-station">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 18l-6-6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <span>Vorherige</span>
+        </button>
+        <button type="button" class="btn btn-primary" id="btn-next-station-footer">
+          <span id="btn-next-footer-label">Weiter zur nächsten Station</span>
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+      </nav>
+    </main>
+
+    <!-- ==================== COMPLETION VIEW ==================== -->
+    <main id="view-complete" class="view view-complete" aria-label="Rundgang abgeschlossen" hidden>
+      <div class="card complete-card">
+        <div class="complete-emblem" aria-hidden="true">✓</div>
+        <p class="eyebrow">Rundgang abgeschlossen</p>
+        <h1 class="complete-title">Vielen Dank für Ihren Besuch</h1>
+        <p class="complete-text">
+          Sie haben alle sechs Stationen zum Thema „Antike Frauenbilder zwischen Macht, Opfer und Mythos“ durchlaufen – von Atalantes Lauf über Daphne, Helena, Laokoon und den Dialog zwischen Lucilla und der Schlummernden Venus bis zu den bekleideten Herkulanerinnen.
+        </p>
+        <div class="complete-actions">
+          <button type="button" class="btn btn-primary" id="btn-complete-home">Zur Startseite &amp; Lageplan</button>
+          <button type="button" class="btn btn-secondary" id="btn-complete-restart">Rundgang von Station 1 neu starten</button>
+        </div>
+      </div>
+    </main>
+
+  </div>
+
+  <!-- ==================== MODAL: INTERACTIVE MAP ==================== -->
+  <div class="modal-backdrop" id="modal-map" role="dialog" aria-modal="true" aria-labelledby="modal-map-title" hidden>
+    <div class="modal-sheet">
+      <div class="modal-header">
+        <div>
+          <p class="eyebrow">Orientierung im Semperbau</p>
+          <h2 class="modal-title" id="modal-map-title">Lageplan &amp; Route</h2>
+        </div>
+        <button type="button" class="icon-btn" data-close-modal="modal-map" aria-label="Lageplan schließen">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        </button>
+      </div>
+      <div class="modal-body" id="modal-map-mount"></div>
+    </div>
+  </div>
+
+  <!-- ==================== MODAL: DEEP-DIVE SHEET ==================== -->
+  <div class="modal-backdrop" id="modal-deepdive" role="dialog" aria-modal="true" aria-labelledby="modal-dd-title" hidden>
+    <div class="modal-sheet modal-sheet-tall">
+      <div class="modal-header">
+        <div>
+          <p class="eyebrow" id="modal-dd-eyebrow">Vertiefung</p>
+          <h2 class="modal-title" id="modal-dd-title"></h2>
+        </div>
+        <button type="button" class="icon-btn" data-close-modal="modal-deepdive" aria-label="Ansicht schließen">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        </button>
+      </div>
+      <div class="modal-body" id="modal-dd-body"></div>
+    </div>
+  </div>
+
+  <!-- ==================== MODAL: IMAGE ZOOM ==================== -->
+  <div class="zoom-backdrop" id="modal-zoom" role="dialog" aria-modal="true" aria-label="Vergrößerte Werkansicht" hidden>
+    <div class="zoom-topbar">
+      <p class="zoom-caption" id="zoom-caption"></p>
+      <button type="button" class="icon-btn icon-btn-dark" data-close-modal="modal-zoom" aria-label="Zoom schließen">
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      </button>
+    </div>
+    <div class="zoom-viewport" id="zoom-viewport">
+      <div class="zoom-canvas" id="zoom-canvas">
+        <img id="zoom-image" src="" alt="">
+        <div class="zoom-fallback" id="zoom-fallback" hidden></div>
+      </div>
+    </div>
+    <div class="zoom-controls">
+      <button type="button" class="zoom-ctrl-btn" id="btn-zoom-out" aria-label="Verkleinern">−</button>
+      <button type="button" class="zoom-ctrl-btn zoom-reset" id="btn-zoom-reset">100%</button>
+      <button type="button" class="zoom-ctrl-btn" id="btn-zoom-in" aria-label="Vergrößern">+</button>
+    </div>
+  </div>
+
+  <!-- Hidden Native Audio Elements (Main & Deep-Dive) -->
+  <audio id="audio-main" preload="metadata"></audio>
+  <audio id="audio-sub" preload="metadata"></audio>
+
+  <script src="./app.js"></script>
+</body>
+</html>

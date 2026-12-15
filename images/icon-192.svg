@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192" width="192" height="192">
+  <rect width="192" height="192" rx="40" fill="#F6F3EC"/>
+  <rect x="14" y="14" width="164" height="164" rx="30" fill="#FFFFFF" stroke="#E7E0D4" stroke-width="3"/>
+  <g fill="none" stroke="#9C4835" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M52 106a44 44 0 0 1 88 0"/>
+    <rect x="44" y="102" width="20" height="36" rx="10" fill="#9C4835"/>
+    <rect x="128" y="102" width="20" height="36" rx="10" fill="#9C4835"/>
+    <path d="M78 136h36" stroke="#B0874B" stroke-width="5"/>
+  </g>
+  <text x="96" y="47" text-anchor="middle" font-family="Georgia, serif" font-size="18" font-weight="700" fill="#1F1D1A" letter-spacing="2">SKD</text>
+</svg>
